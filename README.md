@@ -1,6 +1,6 @@
 # Pollock · PowerPoint 한글 도구
 
-Windows용 PowerPoint에서 한글 스타일의 글자 모양, 문단 모양, 문자표와 표 편집 도구를 사용합니다.
+Windows용 PowerPoint에서 한글 스타일의 글자 모양, 문단 모양, 문자표, 표와 그림 편집 도구를 사용합니다.
 
 **[최신 버전 다운로드](https://github.com/JeongwooPark/pollock-releases/releases/latest)** · [전체 버전](https://github.com/JeongwooPark/pollock-releases/releases)
 
@@ -14,7 +14,10 @@ Windows용 PowerPoint에서 한글 스타일의 글자 모양, 문단 모양, �
 | Alt+T | 문단 모양 |
 | Ctrl+F10 | 문자표 |
 | Ctrl+N 다음 0.8초 이내 T | 표 만들기 |
-| 표 안에서 F5 후 P | 표/셀 속성 |
+| Ctrl+N 다음 0.8초 이내 I | 그림 넣기 |
+| 표 또는 셀 선택 후 P / L / C | 표·셀 속성 / 테두리 / 배경 |
+| 그림 선택 후 P / L | 그림 속성 / 선 속성 |
+| 표 또는 그림에서 Ctrl+N 다음 0.8초 이내 C | 선택한 대상의 캡션 넣기·편집 |
 
 이곳은 배포 전용 저장소입니다. GitHub가 자동 생성하는 **Source code** 압축 파일에는 배포 안내만 들어 있습니다. 프로그램을 설치하려면 Windows 배포 파일을 받으세요.
 
